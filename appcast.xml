@@ -3,6 +3,21 @@
     <channel>
         <title>Sage Highlights</title>
         <item>
+            <title>0.5.1</title>
+            <pubDate>Sun, 06 Dec 2026 08:15:43 -0500</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown">## Improvements
+
+- Automatically checks for updates when Sage Highlights launches.
+- Respects automatic update preferences.
+- Preserves manual and periodic update checks.
+</description>
+            <enclosure url="https://github.com/TheCuriousProcrastinator/Sage-Highlights-Updates/releases/download/v0.5.1/Sage-Highlights-0.5.1.zip" length="3985790" type="application/octet-stream" sparkle:edSignature="NzwI028onhsp0ip/LeRrgptFEQXDflBIdbo7ZziN4GEzTeuDzwAPfgLjwOdIDniYks4aqKkAxmVGYot3W5oECw==" />
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Wed, 25 Nov 2026 14:51:34 -0500</pubDate>
             <sparkle:version>11</sparkle:version>
